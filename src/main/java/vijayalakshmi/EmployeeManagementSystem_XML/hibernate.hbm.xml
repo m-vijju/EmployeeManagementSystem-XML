@@ -1,0 +1,10 @@
+<!DOCTYPE hibernate-mapping PUBLIC 
+    "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+    "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+   <hibernate-mapping>
+<class name="vijayalakshmi.EmployeeManagementSystem_XML.Employee" table="Employee">
+<id name="eid" column="Employee_id"/>
+<property name="ename" column="Employee_name"/>
+<property name="esal" column="Employee_price"/>
+</class>
+</hibernate-mapping>
